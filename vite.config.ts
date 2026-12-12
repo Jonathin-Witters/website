@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import { devtools } from '@tanstack/devtools-vite'
 import tailwindcss from '@tailwindcss/vite'
+import mkcert from 'vite-plugin-mkcert'
 
 import { tanstackStart } from '@tanstack/solid-start/plugin/vite'
 
@@ -15,5 +16,6 @@ export default defineConfig({
     tailwindcss(),
     tanstackStart(),
     solidPlugin({ ssr: true }),
+    mkcert(),
   ],
 })

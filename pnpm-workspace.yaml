@@ -3,3 +3,18 @@ allowBuilds:
   lightningcss: true
 packages:
   - .
+permissions:
+  '@tanstack/devtools-vite':
+    skills: true
+  '@tanstack/solid-router':
+    skills: true
+  '@tanstack/solid-start':
+    skills: true
+skills:
+  dirs:
+    - .agent/skills
+    - .agents/skills
+    - .claude/skills
+    - .cursor/skills
+    - .gemini/skills
+    - .github/skills

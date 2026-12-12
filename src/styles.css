@@ -1,158 +1,168 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
-@import 'tailwindcss';
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
 
 :root {
-  --dark: #2E2C2F;
-  --light: #F3E8EE;
-  --amethyst: #8b53af;
-  --lavender: #9D6ABD;
-  --amethyst-smoke: #A57EBD;
+	--dark: #2e2c2f;
+	--light: #f3e8ee;
+	--amethyst: #8b53af;
+	--lavender: #9d6abd;
+	--amethyst-smoke: #a57ebd;
 }
 
 * {
-  box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 html,
 body,
 #app {
-  min-height: 100%;
+	min-height: 100%;
 }
 
 body {
-  margin: 0;
-  color: var(--dark);
-  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
-  background-color: var(--light);
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+	margin: 0;
+	color: var(--dark);
+	font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+	background-color: var(--light);
+	overflow-x: hidden;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
 }
 
-a {
-  color: var(--dark);
-  text-decoration-color: var(--amethyst);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;
+a.regular,
+a.inverse:hover {
+	color: var(--dark);
+	background-color: var(--light);
+	border-color: var(--dark);
+	text-decoration-color: var(--amethyst);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 2px;
+}
+
+a.regular:hover,
+a.inverse {
+	color: var(--light);
+	background-color: var(--dark);
+	border-color: var(--light);
+	text-decoration-color: var(--amethyst);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 2px;
 }
 
 code {
-  font-size: 0.9em;
-  color: var(--light);
-  border: 1px solid var(--light);
-  background: color-mix(in oklab, var(--dark) 82%, white 18%);
-  border-radius: 7px;
-  padding: 2px 7px;
+	font-size: 0.9em;
+	color: var(--light);
+	border: 1px solid var(--light);
+	background: color-mix(in oklab, var(--dark) 82%, white 18%);
+	border-radius: 7px;
+	padding: 2px 7px;
 }
 
 .page-wrap {
-  width: min(1080px, calc(100% - 2rem));
-  margin-inline: auto;
+	width: min(1080px, calc(100% - 2rem));
+	margin-inline: auto;
 }
 
 .display-title {
-  font-family: 'Fraunces', Georgia, serif;
+	font-family: "Fraunces", Georgia, serif;
 }
 
 .island-shell {
-  border: 1px solid var(--dark);
-  background: var(--light);
-  box-shadow:
-    0 10px 20px var(--dark),
-    0 6px 18px var(--lavender);
-  backdrop-filter: blur(4px);
+	border: 1px solid var(--dark);
+	background: var(--light);
+	box-shadow:
+		0 10px 20px var(--dark),
+		0 6px 18px var(--lavender);
+	backdrop-filter: blur(4px);
 }
 
 .feature-card {
-  background: var(--light);
-  box-shadow:
-    0 8px 16px var(--dark),
-    0 4px 14px var(--lavender);
+	background: var(--light);
+	box-shadow:
+		0 8px 16px var(--dark),
+		0 4px 14px var(--lavender);
 }
 
 .site-header {
-  position: sticky;
-  color: var(--light);
-  top: 0;
-  z-index: 50;
-  border-bottom: 1px solid var(--dark);
-  background: var(--dark);
-  backdrop-filter: blur(10px);
+	position: sticky;
+	color: var(--light);
+	top: 0;
+	z-index: 50;
+	border-bottom: 1px solid var(--dark);
+	background: var(--dark);
+	backdrop-filter: blur(10px);
 }
 
 .nav-shell {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.75rem;
-  padding: 0.75rem 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 0.75rem;
+	padding: 0.75rem 0;
 }
 
 .brand-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-radius: 999px;
-  border: 1px solid var(--light);
-  background: var(--light);
-  padding: 0.5rem 0.875rem;
-  color: var(--dark);
-  text-decoration: none;
-  box-shadow: 0 8px 24px rgba(30, 90, 72, 0.08);
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	border-radius: 999px;
+	border: 1px solid var(--light);
+	background: var(--light);
+	padding: 0.5rem 0.875rem;
+	color: var(--dark);
+	text-decoration: none;
+	box-shadow: 0 8px 24px rgba(30, 90, 72, 0.08);
 }
 
 .island-kicker {
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-weight: 700;
-  font-size: 0.69rem;
-  color: var(--amethyst);
+	letter-spacing: 0.16em;
+	font-weight: 700;
+	font-size: 0.69rem;
+	color: var(--amethyst);
 }
 
 .nav-link {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  color: var(--amethyst-smoke);
-  text-decoration: none;
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	color: var(--amethyst-smoke);
+	text-decoration: none;
 }
 
 .nav-link::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  width: 100%;
-  height: 2px;
-  transform: scaleX(0);
-  transform-origin: left;
-  background: linear-gradient(90deg, var(--amethyst), var(--amethyst-smoke));
-  transition: transform 170ms ease;
+	content: "";
+	position: absolute;
+	left: 0;
+	bottom: -6px;
+	width: 100%;
+	height: 2px;
+	transform: scaleX(0);
+	transform-origin: left;
+	background: linear-gradient(90deg, var(--amethyst), var(--amethyst-smoke));
+	transition: transform 170ms ease;
 }
 
 .nav-link:hover,
 .nav-link.is-active {
-  color: var(--light);
+	color: var(--light);
 }
 
 .nav-link:hover::after,
 .nav-link.is-active::after {
-  transform: scaleX(1);
+	transform: scaleX(1);
 }
 
 .rise-in {
-  animation: rise-in 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+	animation: rise-in 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @keyframes rise-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
-
